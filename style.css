@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+/*styling the navbar*/
+
+header{
+    background: rgb(116, 34, 1);
+    position: fixed;
+    z-index: 5;
+    width:100%;
+}
+header .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.section-content{
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar .nav-menu .nav-item .nav-link{
+    color: rgb(255, 255, 255);
+    padding: 10px 18px;
+    transition: 0.3s ease;
+
+}
+.navbar .nav-menu .nav-item .nav-link:hover{
+    color: rgb(0, 23, 36);
+    background: rgba(255, 141, 47, 0.397);
+    border-radius: 71px;
+}
+
+.navbar .nav-logo .logo-text{
+    color: white;
+}
+.navbar .nav-menu{
+    display: flex;
+    gap: 10px;
+}
+
+/*Styling the whole syte*/
+img{
+   width: 100%;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+button{
+    cursor: pointer;
+    border: none;
+    background: none;
+
+}
+
+.hero-section{
+    background: rgb(114, 54, 39);
+}
+.hero-section .section-content{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+    justify-content: space-between;
+    margin-left: 30px;
+}
+.hero-section .hero-detils .title{
+    font-size:40px ;
+    color: rgb(212, 85, 1);
+    font-family:sans-serif;
+
+}
+.hero-section .hero-detils .discription{
+    max-width: 70%;
+    margin: 24px 0 40px;
+    font-size: 20px;
+}
+
+.hero-section .hero-detils .buttons{
+    display: flex;
+    gap: 23px;
+}
+
+.hero-section .hero-detils .button{
+    background: rgba(255, 141, 47);
+    padding: 10px 10px; 
+    border-radius: 12px;
+    color: brown;
+    font-weight: bold;
+    border: 2px solid transparent;
+    transition: 0.9 ease;
+
+}
+
+.hero-section .hero-detils .button:hover,
+.hero-section .hero-detils .buttons .contact-us
+{
+    color: white;
+    border-color: white;
+    background: transparent;
+}
+
+.hero-section .hero-detils .buttons .contact-us:hover{
+    color: brown;
+    border: 2px solid transparent;
+    background: rgba(255, 141, 47);
+
+}
+.hero-section .hero-image-wrapper{
+    max-width: 400px;
+    margin-right: 30px;
+}
+
+@media screen and(max-width:900px) {
+    .navbar .nav-menu{
+        display: block;
+        background: white;
+        position: fixed;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 300px;
+    }
+}
